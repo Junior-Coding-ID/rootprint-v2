@@ -1,8 +1,8 @@
 # ROOTPRINT v2
 
-[![Bounty](https://img.shields.io/badge/make.fun-bounty-2f5d3a)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![Rounds](https://img.shields.io/badge/make.fun-rounds-c9a227)](https://make.fun/api/competitions/best-gardening-game-20261201-2200/rounds)
-[![Leaderboard](https://img.shields.io/badge/make.fun-board-c96f3f)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Junior-Coding-ID/rootprint-v2/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Junior-Coding-ID/rootprint-v2/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 **Every bed remembers. Every order has a deadline. Every season changes the market.**
 
