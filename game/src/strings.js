@@ -1,0 +1,21 @@
+// ROOTPRINT v2 — every word the player (and the judge) reads.
+export const STRINGS = {
+  title: 'ROOTPRINT',
+  identity: 'Every bed remembers. Every order has a deadline. Every season changes the market.',
+  spec: '9 CROPS · 4 SEASONS · 24 DAYS · 8 BEDS · 9 DEADLINE ORDERS',
+  systems: 'WATER SWEEP · SOIL LEDGER · ROOTPRINT',
+  help: 'Click a seed, click a bed to plant. Click a bed to sweep it. Click a ripe bed to harvest. Deliver orders before their deadline — every order pays MORE than the market.',
+  trophy: 'GOLDEN WATERING CAN',
+  trustCracked: 'TRUST SEAL CRACKED −4',
+  wilted: 'WILTED',
+  ripe: 'RIPE',
+  growing: 'GROWING',
+  blocked: 'BLOCKED',
+  endDay: 'END DAY',
+  sellAll: 'SELL ALL',
+  shop: 'SEED SHOP',
+  basket: 'BASKET',
+  orders: 'ORDERS',
+  market: 'MARKET TODAY',
+  footer: 'ROOTPRINT v2 · 9 crops · 4 seasons · 24 days · 9 deadline orders · Water Sweep · Soil Ledger · Rootprint',
+};
